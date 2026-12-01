@@ -7,7 +7,7 @@
     "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652"
   },
   "announcement": {
-    "enabled": true,
+    "enabled": false,
     "id": "welcome-2026-12-01",
     "type": "card",
     "style": "live",
